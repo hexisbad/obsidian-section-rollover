@@ -1,0 +1,9 @@
+{
+  "id": "section-rollover",
+  "name": "Section Rollover",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Carries unchecked todos from the last daily note into today's, under the same heading, with nesting and note bullets intact.",
+  "author": "Advaith",
+  "isDesktopOnly": false
+}
